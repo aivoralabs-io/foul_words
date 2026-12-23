@@ -17,7 +17,7 @@ jobs:
       id-token: write # the token RubyGems.org trusts
       contents: write # the release on GitHub
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - uses: ruby/setup-ruby@v1
