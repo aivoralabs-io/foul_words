@@ -1,19 +1,21 @@
 name: Release
 
-# A release published on GitHub goes to RubyGems.org by trusted publishing: no key is kept anywhere.
+# A tag of a version puts the gem on RubyGems.org and makes a release on GitHub:
+#   git tag v1.2.0 && git push origin v1.2.0
+# RubyGems.org trusts this file (trusted publishing): no key is kept anywhere.
 on:
-  release:
-    types: [published]
+  push:
+    tags: ['v*']
 
 permissions:
   contents: read
 
 jobs:
-  push:
+  release:
     runs-on: ubuntu-latest
     permissions:
       id-token: write # the token RubyGems.org trusts
-      contents: write # asked for by rubygems/release-gem
+      contents: write # the release on GitHub
     steps:
       - uses: actions/checkout@v5
         with:
@@ -28,3 +30,6 @@ jobs:
       - uses: rubygems/release-gem@v1
         with:
           owner: ${{ vars.RUBYGEMS_OWNER_ID }} # needed for the first version only
+      - run: gh release create "$GITHUB_REF_NAME" --verify-tag --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}
