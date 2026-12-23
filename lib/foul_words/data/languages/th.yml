@@ -1,0 +1,79 @@
+# Thai. Imported from github.com/FlacSy/badwords (see NOTICE) without the entries that are plainly ordinary words.
+# Nobody who speaks the language has proofread it: exact words only, no degrees, no exceptions.
+language: th
+name: Thai
+script: other
+segmented: false
+
+words:
+  insult:
+    - assholes
+    - ballbag
+    - bellend
+    - bollok
+    - cipa
+    - cocks
+    - cumshot
+    - cunillingus
+    - dildo
+    - dildos
+    - duche
+    - felching
+    - fuckers
+    - fuckings
+    - fucks
+    - hore
+    - lusting
+    - orgasim
+    - pisser
+    - pisses
+    - pissing
+    - pissoff
+    - pricks
+    - pussies
+    - rimming
+    - shagging
+    - shite
+    - shits
+    - shitted
+    - shitting
+    - smegma
+    - titt
+    - กระดอ
+    - กระหรี่
+    - กระเด้า
+    - กระเทย
+    - กะเทย
+    - คนร่วมเพศ
+    - จัญไร
+    - จันไร
+    - จิ๋ม
+    - ดอกทอง
+    - ตอแหล
+    - ตูดร่วมเพศ
+    - นิกเกอร์
+    - น้ําแตก
+    - บัดซบ
+    - ผู้หญิงเลว
+    - พ่อง
+    - ระยำ
+    - รูตูด
+    - ลูกชายของ -a-สุนัขตัวเมีย
+    - สุนัขร่วมเพศ
+    - ส้นตีน
+    - หญิงขายบริการ
+    - หญิงชาติชั่ว
+    - ห่าลาก
+    - อมนกเขา
+    - อึ้บ
+    - เจี๊ยว
+    - เชี่ย
+    - เป็นร่วมเพศ
+    - เย็ด
+    - เหลวไหลเกย์
+    - เหียก
+    - เหี้ย
+    - แฟกกิง
+    - แม่คนร่วมเพศ
+    - แม่ง
+    - ไอ้ควาย

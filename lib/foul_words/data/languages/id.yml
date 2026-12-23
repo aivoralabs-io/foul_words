@@ -1,0 +1,98 @@
+# Indonesian. Imported from github.com/FlacSy/badwords (see NOTICE) without the entries that are plainly ordinary words.
+# Nobody who speaks the language has proofread it: exact words only, no degrees, no exceptions.
+language: id
+name: Indonesian
+script: latin
+
+words:
+  insult:
+    - air mani
+    - anjing-keparat
+    - anjingk
+    - anjink
+    - anjir
+    - anying
+    - asu
+    - azizay
+    - 'b@goy'
+    - bagoy
+    - bajingan
+    - bangke
+    - bellend
+    - blowjob
+    - boker
+    - bollok
+    - brengsek
+    - buang hajat
+    - buceta
+    - buritan
+    - celeng
+    - chealeng
+    - chealshit
+    - cheleng
+    - chellenk
+    - chelshit
+    - chleng
+    - cipa
+    - congek
+    - cumshot
+    - cunillingus
+    - d1ckhe4d
+    - d1ckhead
+    - d1ld0
+    - d1ldo
+    - dafuq
+    - dasar bajingan
+    - dengkulmu
+    - dickhe4d
+    - dickhead
+    - dildo
+    - duche
+    - fagging
+    - fck
+    - felching
+    - fellatio
+    - fuck
+    - fucker
+    - fuckoff
+    - fuckyou
+    - ganjen
+    - gendeng
+    - hore
+    - jamput
+    - jancok
+    - jancuk
+    - jiancux
+    - kampret
+    - kecepirit
+    - kehed
+    - keparat
+    - keparat ibu
+    - kontol
+    - kumsigo
+    - mampos
+    - mampus
+    - matamu
+    - monyong
+    - munyuk
+    - munyukers
+    - najong
+    - ndasmu
+    - ngehek
+    - njing
+    - orgasim
+    - pelacur
+    - pengisap ayam
+    - pengunyah karpet
+    - persetan
+    - pisser
+    - pussies
+    - rimming
+    - sheit
+    - shit
+    - shite
+    - sialan
+    - sinting
+    - smegma
+    - tampol
+    - titt

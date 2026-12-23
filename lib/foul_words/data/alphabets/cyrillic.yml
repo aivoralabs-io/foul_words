@@ -1,0 +1,75 @@
+# How Cyrillic letters are disguised.
+# look_alikes: a letter and the signs that look like it. transliteration: Latin letters and the sounds they stand for.
+look_alikes:
+  а: a@4α
+  б: 6b
+  в: b8
+  г: r
+  д: dg
+  е: e3€
+  є: €
+  з: "3"
+  и: u
+  й: u
+  і: i1!|l
+  ї: ï
+  к: k
+  м: m
+  н: h
+  о: o0ο
+  п: n
+  р: pρ
+  с: c$
+  т: t7
+  у: y
+  х: x
+  ч: "4"
+  ш: w
+  ь: b
+  я: "9@"
+
+transliteration:
+  a: а
+  b: б
+  c: к ц
+  ch: ч
+  d: д
+  e: е є
+  f: ф
+  g: г
+  h: х г
+  i: и і й
+  ia: я
+  ie: є
+  iu: ю
+  j: й ж
+  ja: я
+  je: є
+  jo: йо е
+  ju: ю
+  k: к
+  kh: х
+  l: л
+  m: м
+  n: н
+  o: о
+  p: п
+  r: р
+  s: с
+  sch: щ
+  sh: ш
+  shch: щ
+  t: т
+  ts: ц
+  u: у
+  v: в
+  w: в
+  x: х
+  y: и й і ы ь
+  ya: я
+  ye: є е
+  yi: ї
+  yo: йо е
+  yu: ю
+  z: з
+  zh: ж

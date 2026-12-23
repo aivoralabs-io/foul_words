@@ -1,0 +1,73 @@
+# Romanian. Imported from github.com/FlacSy/badwords (see NOTICE) without the entries that are plainly ordinary words.
+# Nobody who speaks the language has proofread it: exact words only, no degrees, no exceptions.
+language: ro
+name: Romanian
+script: latin
+alphabet: ăâîșțşţ
+
+words:
+  insult:
+    - ballbag
+    - bellend
+    - bitching
+    - bollok
+    - boob
+    - buceta
+    - caca
+    - cacă
+    - cipa
+    - cocoș-fraier
+    - cumshot
+    - cunillingus
+    - cur
+    - curve
+    - curvă
+    - câcat
+    - câine-fucker
+    - căţea
+    - de pulărie
+    - dildo-uri
+    - dracului
+    - duche
+    - fecior de curva
+    - felching
+    - fuckings
+    - fucks
+    - fund-fucker
+    - futangiilor
+    - fute
+    - futu-i
+    - fututi
+    - gaozari
+    - hore
+    - idiotule
+    - inpulit
+    - intrerupere de sarcina
+    - la dracu
+    - la naiba
+    - lusting
+    - mama nenorocită
+    - muie
+    - nenorocitule
+    - orgasim
+    - pisser
+    - pissing
+    - pissoff
+    - pizde
+    - pizdă
+    - pișa
+    - poponari
+    - porcarie
+    - pula
+    - pulă
+    - rahat
+    - rimming
+    - shitted
+    - skank
+    - sloboz
+    - smegma
+    - smucitură-off
+    - titt
+    - wank
+    - zeu-al naibii
+    - ţâţe

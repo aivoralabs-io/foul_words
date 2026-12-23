@@ -1,0 +1,139 @@
+# Czech. Imported from github.com/FlacSy/badwords (see NOTICE) without the entries that are plainly ordinary words.
+# Nobody who speaks the language has proofread it: exact words only, no degrees, no exceptions.
+language: cs
+name: Czech
+script: latin
+alphabet: áčďéěíňóřšťúůýž
+
+words:
+  insult:
+    - ass-fucker
+    - ballbag
+    - bastard
+    - bellend
+    - bitching
+    - blbost
+    - bollok
+    - bordel
+    - buceta
+    - buzna
+    - bůh-zatracený
+    - chcanky
+    - chcaní
+    - chcánky
+    - chcát
+    - chuj
+    - chčije
+    - cipa
+    - cumshot
+    - cunillingus
+    - cunt
+    - debil
+    - dildo
+    - dildy
+    - do piče
+    - do prdele
+    - dršťka
+    - držka
+    - duche
+    - děvka
+    - flundra
+    - fucker
+    - fuckers
+    - fuckings
+    - fucks
+    - hajzl
+    - hovadina
+    - hovadiny
+    - hovna
+    - jebat
+    - kadit
+    - kadí
+    - kadění
+    - klovaný pták
+    - kokot
+    - kokotina
+    - kokotiny
+    - koňomrd
+    - kretén
+    - kreténi
+    - kruci
+    - kunda
+    - kurva
+    - mamrd
+    - mamrdi
+    - matka fucker
+    - mrdat
+    - mrdka
+    - mrdník
+    - na hovno
+    - negr
+    - negři
+    - orgasim
+    - pes-fucker
+    - pisser
+    - pisses
+    - pissing
+    - pissoff
+    - pizda
+    - piča
+    - pochcaná
+    - pochcaný
+    - pochcat
+    - pochčije
+    - pokurvená
+    - pokurvení
+    - pokurvený
+    - pokurvit
+    - pokurví
+    - pomočená
+    - pomočený
+    - prasárna
+    - prasárny
+    - prcat
+    - prd
+    - prdel
+    - prdele
+    - prdelka
+    - prdy
+    - prdění
+    - prdět
+    - pricks
+    - pussies
+    - píčus
+    - rimming
+    - sakra
+    - sere
+    - shemale
+    - shinging
+    - shite
+    - shits
+    - shitting
+    - skank
+    - sluts
+    - smegma
+    - sračka
+    - sračky
+    - srát
+    - teplouš
+    - titt
+    - v prdeli
+    - vypíčenec
+    - wank
+    - zasraný
+    - zatraceně
+    - zkurvená
+    - zkurvení
+    - zkurvený
+    - zkurvil
+    - zkurvit
+    - zkurvysyn
+    - zkurvysyni
+    - zkurví
+    - zmrd
+    - čurat
+    - čurák
+    - řitě
+    - řiť
+    - šoustat
+    - šulin

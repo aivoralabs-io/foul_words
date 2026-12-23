@@ -1,0 +1,201 @@
+# French. Imported from github.com/FlacSy/badwords (see NOTICE) without the entries that are plainly ordinary words.
+# Nobody who speaks the language has proofread it: exact words only, no degrees, no exceptions.
+language: fr
+name: French
+script: latin
+alphabet: éèêëàâçîïôûùü
+
+words:
+  insult:
+    - anculé
+    - anculés
+    - ankulé
+    - ankulés
+    - baise
+    - baisent
+    - baises
+    - baiseur de chien
+    - baiseurs
+    - baisé
+    - baisée
+    - bellend
+    - bigornette
+    - bite
+    - bloblos
+    - bollok
+    - boob
+    - bordel
+    - brackmard
+    - branlage
+    - branler
+    - branlette
+    - branleur
+    - branleuse
+    - brouter le cresson
+    - buceta
+    - caguer
+    - caguette
+    - cassecouille
+    - cassecouilles
+    - cassecul
+    - chiasse
+    - chiasses
+    - chibre
+    - chibres
+    - chier
+    - chiottes
+    - chiure
+    - chié
+    - chiée
+    - choune
+    - cipa
+    - clille
+    - con
+    - conerie
+    - coneries
+    - connard
+    - connards
+    - connasse
+    - conne
+    - conneau
+    - connerie
+    - conneries
+    - connes
+    - cons
+    - couillasse
+    - couille
+    - couilles
+    - cramouille
+    - cul
+    - culs
+    - cunillingus
+    - des balles
+    - déconne
+    - déconner
+    - dégueulasse
+    - dégueulasses
+    - dégueux
+    - emmerdant
+    - emmerdent
+    - emmerder
+    - emmerdeur
+    - emmerdeurs
+    - emmerdeuse
+    - emmerdeuses
+    - emmerdé
+    - empapaoutage
+    - enchier
+    - enculer
+    - enculeur
+    - enculeurs
+    - enculé
+    - enculée
+    - enfoiré
+    - enfoirée
+    - envoyerchier
+    - fagging
+    - faire chier
+    - fermersagueule
+    - fermetagueule
+    - fille de pute
+    - fils de pute
+    - fion
+    - fions
+    - foutre
+    - fuckings
+    - glaoui
+    - godemiché
+    - gouine
+    - grande folle
+    - grogniasse
+    - gueule
+    - hore
+    - juter
+    - kul
+    - la putain de ta mère
+    - malpt
+    - merdasse
+    - merde
+    - merder
+    - merdes
+    - merdeuse
+    - merdeuses
+    - merdeux
+    - merdier
+    - merdiers
+    - merdik
+    - merdiks
+    - merdique
+    - merdiques
+    - merdé
+    - moule-bite
+    - mère enculée
+    - nique ta mère
+    - nique ta race
+    - nulach
+    - 'nulach’'
+    - nulàchier
+    - nègre
+    - nègres
+    - orgasim
+    - palucher
+    - partouse
+    - partouz
+    - partouze
+    - partouzer
+    - partouzeur
+    - partouzeurs
+    - pisse
+    - pisser
+    - pissé
+    - plancul
+    - pouffiasse
+    - pousse-crotte
+    - putain
+    - putain de
+    - putaindemerde
+    - pute
+    - pédale
+    - pédé
+    - péterlescouilles
+    - queutard
+    - quéquette
+    - rienàenculer
+    - rienàfoutre
+    - rimming
+    - sac à foutre
+    - sac à merde
+    - salaud
+    - sallopperie
+    - salope
+    - saloperie
+    - saloperies
+    - salopes
+    - salopperie
+    - se branler
+    - skank
+    - smegma
+    - suce
+    - suceuse
+    - tapiner
+    - tapinner
+    - tapiné
+    - tappiner
+    - tappinner
+    - teuch
+    - titt
+    - tracedepneu
+    - tracesdepneu
+    - troncher
+    - trou du cul
+    - troudeballe
+    - trouduc
+    - trouducs
+    - trouducul
+    - trouducune
+    - trousdeballe
+    - trousducul
+    - turlute
+    - yeule
+    - zigounette
+    - zizi

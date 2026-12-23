@@ -1,0 +1,26 @@
+# How Latin letters are disguised: a letter and the signs that look like it.
+look_alikes:
+  a: 4@аα
+  b: 8в
+  c: сς
+  d: ԁ
+  e: 3е€ε
+  g: "9"
+  h: нһ
+  i: 1!|іι
+  j: ј
+  k: кκ
+  l: 1|
+  m: м
+  n: пη
+  o: 0оο
+  p: рρ
+  r: г
+  s: 5$ѕ
+  t: 7+тτ
+  u: υи
+  v: ν
+  w: ωш
+  x: хχ
+  y: уγ
+  z: "2"

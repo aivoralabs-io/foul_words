@@ -1,0 +1,93 @@
+# Norwegian. Imported from github.com/FlacSy/badwords (see NOTICE) without the entries that are plainly ordinary words.
+# Nobody who speaks the language has proofread it: exact words only, no degrees, no exceptions.
+language: 'no'
+name: Norwegian
+script: latin
+alphabet: æøå
+
+words:
+  insult:
+    - analmåltid
+    - analsaft
+    - analsaften
+    - analsafter
+    - asshole
+    - babyknuller
+    - blaasejobb
+    - blåsejobb
+    - bæsj
+    - bæsje
+    - bæsjet
+    - drite
+    - driter
+    - dritt
+    - dritten
+    - drittsekk
+    - drittsekken
+    - drittsekkene
+    - drittsekker
+    - dyreknulling
+    - dyresex
+    - faen
+    - faen i helvete
+    - faenivold
+    - faens
+    - fakk
+    - fandens
+    - fanken
+    - fingerpule
+    - fingerpuling
+    - fise
+    - fitte
+    - fittesaft
+    - forbanna
+    - forbannet
+    - forjævlig
+    - fuck
+    - fy faen
+    - føkk
+    - føkka
+    - føkke
+    - føkker
+    - føkking
+    - føkkings
+    - helvete
+    - helvetet
+    - håndjager
+    - hælvete
+    - hælvetes
+    - jæskla
+    - jævel
+    - jævelen
+    - jævelene
+    - jævelskap
+    - jævla
+    - jævlene
+    - jævler
+    - jævlig
+    - kuk
+    - kukene
+    - kuker
+    - morraknuller
+    - morrapuler
+    - nigger
+    - pakkis
+    - pikk
+    - pisse
+    - poddi
+    - pokker
+    - prompe
+    - promper
+    - prompet
+    - promping
+    - pungsvette
+    - rasshøl
+    - rauhull
+    - ræva
+    - ræven
+    - shit
+    - skitt
+    - sotrør
+    - ståpikk
+    - ståpikkene
+    - ståpikker

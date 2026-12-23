@@ -1,0 +1,107 @@
+# Swedish. Imported from github.com/FlacSy/badwords (see NOTICE) without the entries that are plainly ordinary words.
+# Nobody who speaks the language has proofread it: exact words only, no degrees, no exceptions.
+language: sv
+name: Swedish
+script: latin
+alphabet: åäö
+
+words:
+  insult:
+    - arselhål
+    - arsle
+    - arslen
+    - ass-fucker
+    - attans
+    - avsugning
+    - bastard
+    - bellend
+    - bitching
+    - bollok
+    - boob
+    - buceta
+    - bög
+    - cipa
+    - cock-suga
+    - cumshot
+    - cunillingus
+    - dildo
+    - dildos
+    - discofitta
+    - dra åt helvete
+    - duche
+    - fagging
+    - faggots
+    - felching
+    - fellatio
+    - fisande
+    - fitta
+    - fittig
+    - fucker
+    - fuckers
+    - fuckings
+    - fucks
+    - för helvete
+    - förbannad
+    - god-damned
+    - helvete
+    - hora
+    - hore
+    - hund-fucker
+    - hundskit
+    - hästskit
+    - jerk-off
+    - jävla
+    - jävlar
+    - knulla
+    - kuk
+    - kuksås
+    - kåt
+    - kötthuvud
+    - köttnacke
+    - lusting
+    - mamma fucker
+    - mattan mattan
+    - neger
+    - nigger
+    - niggers
+    - orgasim
+    - pecker
+    - piss
+    - pisser
+    - pisses
+    - pissing
+    - pitt
+    - porr
+    - prutt
+    - pök
+    - rimming
+    - runka
+    - röv
+    - rövgott
+    - rövhål
+    - rövknulla
+    - satans
+    - shagging
+    - shemale
+    - shite
+    - shits
+    - shitted
+    - shitting
+    - shitty
+    - skank
+    - skit
+    - skit ner dig
+    - skita
+    - skitdålig
+    - skitsnack
+    - slampa
+    - sluts
+    - smegma
+    - snedfitta
+    - snefitta
+    - son-of-a-tik
+    - sätta på
+    - tidelag
+    - titt
+    - tuttar
+    - wank

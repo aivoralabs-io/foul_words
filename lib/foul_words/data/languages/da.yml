@@ -1,0 +1,136 @@
+# Danish. Imported from github.com/FlacSy/badwords (see NOTICE) without the entries that are plainly ordinary words.
+# Nobody who speaks the language has proofread it: exact words only, no degrees, no exceptions.
+language: da
+name: Danish
+script: latin
+alphabet: æøå
+
+words:
+  insult:
+    - abelort
+    - agurketud
+    - ballbag
+    - bellend
+    - blowjob
+    - bollok
+    - boob
+    - boobs
+    - bovlam
+    - buceta
+    - bøsserøv
+    - cipa
+    - cock
+    - cumshot
+    - cunillingus
+    - dildo
+    - dildoer
+    - duche
+    - fag
+    - fagging
+    - fandeme
+    - fanden
+    - fandme
+    - felching
+    - fellatio
+    - fisse
+    - fissehår
+    - fock
+    - focker
+    - for pokker
+    - forpulede
+    - forpulet
+    - fuck
+    - fucked
+    - fucker
+    - fuckers
+    - fuckings
+    - fucks
+    - fåk
+    - fåking
+    - fåkker
+    - hestepik
+    - hore
+    - hund-fucker
+    - jerk-off
+    - kusse
+    - kussekryller
+    - kvabodder
+    - kvajhoved
+    - kvajpande
+    - lort
+    - lorte
+    - lortefjæs
+    - lorteøre
+    - luder
+    - lusepuster
+    - lusting
+    - mor fucker
+    - møgdyr
+    - narhat
+    - narrehat
+    - narrøv
+    - nigger
+    - niggere
+    - orgasim
+    - pecker
+    - pestspreder
+    - pik
+    - pikfjæs
+    - pikhoved
+    - pikhår
+    - pikslugeri
+    - piksutteri
+    - pis
+    - pisse af
+    - pissed
+    - pisser
+    - pisses
+    - pissing
+    - pladderabe
+    - pokkers
+    - pussies
+    - retard
+    - rimming
+    - rulletobak
+    - røv
+    - røv-fucker
+    - røvhul
+    - røvhuller
+    - røvskæg
+    - røvspræke
+    - satanedeme
+    - satme
+    - sgu
+    - shagging
+    - shemale
+    - shit
+    - shite
+    - shitted
+    - sjatpisser
+    - sjofelheder
+    - skank
+    - skid
+    - skide
+    - skider
+    - skiderik
+    - skidespræller
+    - skvadderhoved
+    - skvatpisser
+    - slapsvans
+    - sluts
+    - smegma
+    - spunk
+    - spytslikker
+    - søn-of-a-bitch
+    - titt
+    - torskepande
+    - tæve
+    - tæver
+    - tøsedreng
+    - wank
+    - åndsamøbe
+    - åndsbolle
+    - åndsforsnottet
+    - ærkefjols
+    - æsler
+    - øgleyngel

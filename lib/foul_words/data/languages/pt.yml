@@ -1,0 +1,162 @@
+# Portuguese. Imported from github.com/FlacSy/badwords (see NOTICE) without the entries that are plainly ordinary words.
+# Nobody who speaks the language has proofread it: exact words only, no degrees, no exceptions.
+language: pt
+name: Portuguese
+script: latin
+alphabet: ãõçáéíóúâêô
+
+words:
+  insult:
+    - ass-filho da puta
+    - balalao
+    - bate uma
+    - bellend
+    - bicha
+    - bichas
+    - biscate
+    - boceta
+    - bollok
+    - boob
+    - boquete
+    - bosta
+    - braulio de borracha
+    - buceta
+    - bunda
+    - cabrao
+    - cacete
+    - caga
+    - cagada
+    - cagadas
+    - cagadeira
+    - cagadela
+    - cagado
+    - cagados
+    - cagai
+    - cagais
+    - cagalhão
+    - cagam
+    - cagamos
+    - cagando
+    - caganeira
+    - caganita
+    - caganitas
+    - cagar
+    - cagara
+    - cagaram
+    - cagaras
+    - cagardes
+    - cagarei
+    - cagareis
+    - cagarem
+    - cagaremos
+    - cagares
+    - cagaria
+    - cagariam
+    - cagarias
+    - cagarmos
+    - cagará
+    - cagarás
+    - cagarão
+    - cagaríamos
+    - cagaríeis
+    - cagas
+    - cagasse
+    - cagassem
+    - cagasses
+    - cagaste
+    - cagastes
+    - cagava
+    - cagavam
+    - cagavas
+    - cagem
+    - cagemos
+    - cago
+    - cagou
+    - cagueiro
+    - cagámos
+    - cagáramos
+    - cagáreis
+    - cagásseis
+    - cagássemos
+    - cagávamos
+    - cagáveis
+    - cagão
+    - caralho
+    - chochota
+    - cipa
+    - cocó
+    - cocô
+    - colhoes
+    - comedor de tapetes
+    - cona
+    - cu
+    - cunillingus
+    - dildo
+    - dildos
+    - dog-filho da puta
+    - duche
+    - escarreta
+    - esporra
+    - fagging
+    - felching
+    - filho da puta
+    - filhos da puta
+    - foda
+    - foda-se
+    - fodasse
+    - fode
+    - foder
+    - fodido
+    - gozada
+    - gozar
+    - grelho
+    - hore
+    - merda
+    - merdas
+    - merdimbuca
+    - mijando
+    - mijar
+    - mijo
+    - niggers
+    - não me chateies
+    - orgasim
+    - otário
+    - paneleiro
+    - peidar
+    - peido
+    - peituda
+    - pentelho
+    - pica
+    - pingadeira
+    - pintelheira
+    - pintelho
+    - pisser
+    - poia
+    - porra
+    - pqp
+    - punheta
+    - puta
+    - puta que pariu
+    - puta que te pariu
+    - putaria
+    - puto
+    - queca
+    - rimming
+    - sacanagem
+    - sapatona
+    - sefoda
+    - shite
+    - skank
+    - smegma
+    - titt
+    - transando
+    - transar
+    - trepada
+    - vadia
+    - vadias
+    - vagabunda
+    - vagabundo
+    - vai tomar no cu
+    - vai-te foder
+    - xana
+    - xochota

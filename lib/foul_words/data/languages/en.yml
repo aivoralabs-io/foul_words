@@ -1,0 +1,121 @@
+# English. An original list: stems with the prefixes and the endings they take. The format: uk.yml and README.
+# Words that are ordinary as well (anatomy, birds, tools, names of peoples) are left out or allowed in phrases.
+language: en
+name: English
+script: latin
+particles: a i u r
+
+prefixes:
+  fuck: mother mutha mudda butt face skull mind dumb rat brain bum arse ass cluster un abso head dog pig what the get
+  shit: bull horse dip ape bat dog chicken pig jack holy full dumb eat
+
+endings:
+  plural: 0 s es
+
+stems:
+  strong:
+    - fuck | fuck | *
+    - fuck | fuk | 0 in ing er ers ed s u
+    - fuck | fck | 0 in ing er ers ed s u
+    - "| cunt | 0 s y ish ing ed face faces"
+    - "| cocksuck | *"
+    - "| nigg | er ers a as az ah ahs uh let lets"
+  insult:
+    - "| bitch | 0 es y ing in ed ass asses"
+    - dumb jack smart fat lard kick wise dip pan | ass | 0 es
+    - dumb | asshole | plural
+    - "| ass | hat hats wipe wipes clown clowns face faces licker lickers fuck head heads"
+    - "| arsehole | plural"
+    - "| dick | head heads wad wads face faces less"
+    - "| bastard | 0 s"
+    - "| whor | e es ing ish"
+    - "| slut | 0 s ty tier tiest"
+    - "| fagg | ot ots oty y"
+    - "| fag | 0 s"
+    - "| twat | 0 s"
+    - "| wanker | 0 s"
+    - "| retard | 0 s ed"
+    - "| douchebag | *"
+    - "| scumbag | plural"
+    - "| shithead | plural"
+    - "| shitface | *"
+    - "| cockhead | plural"
+    - "| skank | 0 s y"
+    - "| spic | 0 s"
+    - "| kike | 0 s"
+    - "| paki | 0 s"
+    - "| wetback | plural"
+    - "| raghead | plural"
+    - "| towelhead | plural"
+    - "| bellend | plural"
+    - "| tosser | plural"
+  mild:
+    - shit | shit | 0 s ty tier ted ting ter ters hole holes show shows storm storms bag bags load loads post posts posting
+    - "| shite | 0"
+    - "| cock | 0 s"
+    - "| dick | 0 s"
+    - "| puss | y ies"
+    - "| ass | plural"
+    - "| arse | 0 s"
+    - "| tits | 0"
+    - "| titt | y ies"
+    - "| boob | 0 s ies"
+    - "| cumshot | plural"
+    - god | damn | 0 ed it
+    - "| crap | 0 py per"
+    - "| piss | 0 ed es ing er ers off"
+    - "| wank | 0 s ed ing y"
+    - "| jizz | 0 ed ing"
+    - "| blowjob | plural"
+    - "| handjob | plural"
+    - "| dildo | 0 s es"
+    - "| clit | 0 s"
+    - "| bollocks | 0"
+    - "| jackoff | 0"
+    - "| jerkoff | 0 s"
+
+words:
+  strong: [fvck*, fuq, fcuk, phuck*, phuk, motherfuck*, mofo, mofos]
+  insult: [biatch, beotch, biotch, azzhole, azzholes, thot]
+  mild: [stfu, sheit]
+
+allow:
+  # names of people, books and places
+  - moby dick
+  - dick cheney
+  - dick van dyke
+  - dick tracy
+  - dick turpin
+  - dick clark
+  - dick smith
+  - dick advocaat
+  - dick grayson
+  - dick whittington
+  - dick and harry
+  - philip k dick
+  - andy dick
+  - pussy riot
+  - cock lane
+  # animals, plants and dishes
+  - pussy willow*
+  - pussy cat*
+  - cock a doodle*
+  - cock and bull
+  - weather cock*
+  - coal tits
+  - blue tits
+  - marsh tits
+  - willow tits
+  - bearded tits
+  - spotted dick
+  # ordinary phrases
+  - spic and span
+  - fire retard*
+  - flame retard*
+  # letters doubled in earnest, and what the other languages would read in them
+  - annals
+  - assess
+  - shiite*
+  - curvy
+  - muddily
+  - joppa

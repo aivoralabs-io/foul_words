@@ -1,0 +1,71 @@
+foul_words
+Copyright (c) 2026 Aivora Labs
+Licensed under the MIT License; see LICENSE.
+
+The code and the dictionaries of Ukrainian, Russian and English (uk.yml, ru.yml, en.yml) are original.
+
+The dictionaries of the other languages in lib/foul_words/data/languages (cs, da, de, el, es, es_419, fi, fr, hu, id,
+it, ja, ko, nl, no, pl, pt, pt_br, ro, sv, th, tr) are the word lists of BadWords, which in turn include the two lists
+named after it. They were changed: put into the format of this gem, lowercased and deduplicated, and entries that are
+ordinary words, anatomical and medical terms, names of peoples and remarks of translators were removed.
+
+-------------------------------------------------------------------------------
+BadWords
+https://github.com/FlacSy/badwords
+
+MIT License
+
+Copyright (c) 2024 FlacSy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+List of Dirty, Naughty, Obscene and Otherwise Bad Words (LDNOOBW)
+https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words
+
+Licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Entries of this collection are in the lists of all the languages above except el, es_419, id, pt_br and ro, with the
+changes described above. The authors of the collection do not endorse this gem.
+
+-------------------------------------------------------------------------------
+washyourmouthoutwithsoap
+https://github.com/thisandagain/washyourmouthoutwithsoap
+
+The MIT License
+
+Copyright (c) 2018 Andrew Sliwinski.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
